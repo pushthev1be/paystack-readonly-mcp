@@ -1,0 +1,21 @@
+{
+  "name": "paystack-readonly-mcp",
+  "version": "1.0.0",
+  "description": "Read-only Paystack MCP server that works with live keys: look up transactions, customers, subscriptions, settlements and disputes from Claude, Cursor or any MCP client, with no way to move money.",
+  "type": "module",
+  "main": "lib.js",
+  "bin": { "paystack-readonly-mcp": "server.js" },
+  "files": ["server.js", "lib.js", "README.md", "LICENSE"],
+  "scripts": { "start": "node server.js", "test": "node test/test.mjs" },
+  "engines": { "node": ">=20" },
+  "keywords": ["paystack", "mcp", "model-context-protocol", "claude", "payments", "nigeria", "read-only"],
+  "author": "Simon Olawuyi (https://simonolawuyi.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/pushthev1be/paystack-readonly-mcp.git" },
+  "homepage": "https://simonolawuyi.com/paystack-mcp/",
+  "bugs": { "url": "https://github.com/pushthev1be/paystack-readonly-mcp/issues" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "3.25.76"
+  }
+}
