@@ -51,7 +51,7 @@ config files. You can also pass it as `PAYSTACK_SECRET_KEY` instead.
 ```sh
 claude mcp add paystack --scope user \
   -e PAYSTACK_KEY_FILE=/home/you/.paystack/live_key \
-  -- npx -y paystack-readonly-mcp
+  -- npx -y github:pushthev1be/paystack-readonly-mcp
 ```
 
 **Claude Desktop, Cursor, and other JSON configs**
@@ -61,7 +61,7 @@ claude mcp add paystack --scope user \
   "mcpServers": {
     "paystack": {
       "command": "npx",
-      "args": ["-y", "paystack-readonly-mcp"],
+      "args": ["-y", "github:pushthev1be/paystack-readonly-mcp"],
       "env": { "PAYSTACK_KEY_FILE": "/home/you/.paystack/live_key" }
     }
   }
@@ -73,7 +73,7 @@ claude mcp add paystack --scope user \
 ```toml
 [mcp_servers.paystack]
 command = "npx"
-args = ["-y", "paystack-readonly-mcp"]
+args = ["-y", "github:pushthev1be/paystack-readonly-mcp"]
 env = { PAYSTACK_KEY_FILE = "/home/you/.paystack/live_key" }
 ```
 
