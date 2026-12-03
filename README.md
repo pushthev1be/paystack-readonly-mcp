@@ -1,5 +1,7 @@
 # paystack-readonly-mcp
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/pushthev1be-paystack-readonly-mcp-9k2y8a?v=3017a6297609a4bf702e7e3640e5cace)](https://m8ven.ai/mcp/pushthev1be-paystack-readonly-mcp-9k2y8a?s=readme)
+
 A read-only [MCP](https://modelcontextprotocol.io) server for [Paystack](https://paystack.com) that **works with live keys**.
 Ask Claude, Cursor, Gemini CLI or any MCP client things like *"did this customer's payment go through?"*,
 *"why didn't this subscription renew?"* or *"what did we settle this week?"*, against your real account,
